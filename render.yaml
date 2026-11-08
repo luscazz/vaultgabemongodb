@@ -1,7 +1,7 @@
-# Configuracao do VaultGabe T2 no Render (Blueprint).
+# Configuracao do VaultGabe (versao MongoDB) no Render (Blueprint).
 services:
   - type: web
-    name: vaultgabe-t2
+    name: vaultgabemongodb
     runtime: node
     region: ohio
     plan: free

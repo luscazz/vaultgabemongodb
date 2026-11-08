@@ -39,7 +39,7 @@ Não há login: o seletor **"Entrar como"**, no topo, escolhe o usuário de demo
 ## Estrutura do projeto
 
 ```
-vaultgabe-t2/
+vaultgabemongodb/
 ├── database/
 │   ├── origem_postgresql/  Banco do T1: scripts SQL (01 a 04) e as consultas SQL, fonte da migração
 │   ├── colecoes.mjs        Coleções do MongoDB: validação e índices
