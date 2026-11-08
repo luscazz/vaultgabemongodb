@@ -4,7 +4,7 @@
 
 Marketplace de skins de Counter-Strike 2: busca no catálogo com filtros combinados, inventário de cada usuário, publicação e cancelamento de anúncios, compra com pagamento simulado e avaliação do vendedor.
 
-**Aplicação no ar:** *(link do Render, a preencher depois da publicação)*
+**Aplicação no ar:** https://vaultgabemongodb.onrender.com (no plano gratuito do Render, o primeiro acesso depois de um tempo sem uso pode levar cerca de 1 minuto)
 
 Projeto da disciplina **Banco de Dados II, Parte 2**: a aplicação da Parte 1 (PostgreSQL) com o banco migrado para o **MongoDB**. As telas e as funcionalidades são as mesmas; mudou a forma de guardar e consultar os dados. As 20 tabelas do BD I viraram 11 coleções, descritas em [`docs/colecoes.md`](docs/colecoes.md).
 
