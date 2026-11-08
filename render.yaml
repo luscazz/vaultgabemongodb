@@ -1,0 +1,18 @@
+# Configuracao do VaultGabe T2 no Render (Blueprint).
+services:
+  - type: web
+    name: vaultgabe-t2
+    runtime: node
+    region: ohio
+    plan: free
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /api/saude
+    autoDeployTrigger: commit
+    envVars:
+      - key: MONGODB_URI    # preenchido no painel do Render
+        sync: false
+      - key: MONGODB_DB
+        value: vaultgabe
+      - key: NODE_ENV
+        value: production
