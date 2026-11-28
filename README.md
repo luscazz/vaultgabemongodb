@@ -6,7 +6,7 @@ Marketplace de skins de Counter-Strike 2: busca no catálogo com filtros combina
 
 **Aplicação no ar:** https://vaultgabemongodb.onrender.com (no plano gratuito do Render, o primeiro acesso depois de um tempo sem uso pode levar cerca de 1 minuto)
 
-Projeto da disciplina **Banco de Dados II, Parte 2**: a aplicação da Parte 1 (PostgreSQL) com o banco migrado para o **MongoDB**. As telas e as funcionalidades são as mesmas; mudou a forma de guardar e consultar os dados. As 20 tabelas do BD I viraram 11 coleções, descritas em [`docs/colecoes.md`](docs/colecoes.md).
+Projeto da disciplina **Banco de Dados II, Parte 2**: a aplicação da Parte 1 (PostgreSQL) com o banco migrado para o **MongoDB**. As telas e as funcionalidades são as mesmas; mudou a forma de guardar e consultar os dados. As 20 tabelas do BD I viraram 11 coleções, descritas em [`docs/colecoes.md`](docs/colecoes.md). O relatório da migração está em [`docs/relatorio_t2.pdf`](docs/relatorio_t2.pdf).
 
 **Autores:** Lucas Ienne, Lucas Silveira, Vinicius de Paula e Gabriel Trevisoli.
 
@@ -47,7 +47,8 @@ vaultgabemongodb/
 │   ├── conferir.mjs        Confere se tudo foi migrado (npm run conferir)
 │   └── buscas_t3/          As 8 buscas do relatório, em SQL e em MongoDB (npm run buscas)
 ├── docs/
-│   └── colecoes.md         Das tabelas para as coleções, exemplos e regras de negócio
+│   ├── colecoes.md         Das tabelas para as coleções, exemplos e regras de negócio
+│   └── relatorio_t2.pdf    Relatório da migração
 ├── src/                    Servidor Node.js (Express)
 │   ├── banco.js            Conexão com o MongoDB e execução das consultas pelo nome
 │   ├── consultas/          As consultas da aplicação em MongoDB, um arquivo por página
